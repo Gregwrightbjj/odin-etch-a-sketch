@@ -1,0 +1,47 @@
+body {
+    margin: 24px;
+    font-family: system-ui, sans-serif;
+    text-align: center;
+}
+
+#new-grid {
+    padding: 8px 16px;
+    font: inherit;
+}
+
+#grid {
+    /* The board can shrink on a small screen, up to 640px wide.
+       Aspect ratio 1 makes its height equal to its width. */
+    width: min(85vw, 640px);
+    aspect-ratio: 1;
+    margin: 16px auto;
+    outline: 2px solid #243447;
+
+    /* Stack the rows from top to bottom. */
+    display: flex;
+    flex-direction: column;
+}
+
+.row {
+    /* Share the board's height equally across all rows. */
+    flex: 1;
+    min-height: 0;
+
+    /* Inside each row, put the squares side by side. */
+    display: flex;
+}
+
+.square {
+    /* Each square gets an equal share of its row's width. */
+    flex: 1;
+    min-width: 0;
+    background-color: white;
+
+    /* Draw a thin line inside each square without changing its size. */
+    box-shadow: inset 0 0 0 0.5px #d4dde4;
+}
+
+.square.drawn {
+    /* JavaScript adds this class to leave a mark. */
+    background-color: #243447;
+}
