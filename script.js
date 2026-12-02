@@ -23,5 +23,17 @@ function buildGrid(squaresPerSide) {
     grid.replaceChildren(board);
 }
 
+
+// Listen for the mouse moving onto any element inside the board.
+grid.addEventListener("mouseover", (event) => {
+    // event.target is the element the mouse just moved onto.
+    const square = event.target;
+
+    // If it's a square, add the CSS class that turns it dark.
+    if (square.classList.contains("square")) {
+        square.classList.add("drawn");
+    }
+});
+
 // Build the first board as soon as the page loads.
 buildGrid(startingSize);
