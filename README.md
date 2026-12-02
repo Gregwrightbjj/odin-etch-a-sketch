@@ -1,1 +1,37 @@
-# odin-etch-a-sketch
+# Etch-a-Sketch
+
+**Live demo** · [Open the drawing board](https://gregwrightbjj.github.io/odin-etch-a-sketch/)
+
+Etch-a-Sketch is a browser drawing board built for [The Odin Project’s Foundations curriculum](https://www.theodinproject.com/lessons/foundations-etch-a-sketch). The project practices creating page elements with JavaScript, arranging them with CSS Flexbox, and responding to mouse and button events.
+
+## How to use it
+
+1. Open the demo. The board starts with 16 rows of 16 squares.
+2. Move your mouse over the board to draw. Each square you pass over turns dark and keeps its color.
+3. Click **New grid** to clear the drawing and choose a new size. Enter a whole number from `1` to `100` for the number of squares **per side**.
+4. Try `64` to get a finer drawing surface. The board stays the same overall size and now contains 4,096 smaller squares. Canceling or entering an invalid size keeps the current drawing.
+
+## How it works
+
+- **Building the board.** `buildGrid()` uses one loop to create the rows and another to fill each row with squares. It assembles the rows in a document fragment, then uses `replaceChildren()` to swap in the finished board in one step.
+- **Sizing the squares.** Flexbox stacks the rows and divides each row into equal-width squares. CSS keeps the board square and limits its width to 640 pixels, so increasing the number of squares makes each square smaller.
+- **Drawing with the mouse.** A single `mouseover` listener on the board checks which element the mouse entered. When that element is a square, JavaScript adds the `drawn` class and CSS changes its background color. The listener stays attached to the board when the squares are replaced.
+- **Resetting the drawing.** The button reads the requested size, checks that it is a whole number in the allowed range, and calls the same `buildGrid()` function used when the page first loads.
+
+## Run locally
+
+```bash
+# Download the project and enter its folder.
+git clone https://github.com/Gregwrightbjj/odin-etch-a-sketch.git
+cd odin-etch-a-sketch
+```
+
+Open `index.html` in a desktop browser. The project uses plain HTML, CSS, and JavaScript and runs directly from the saved files.
+
+## Project files
+
+| File | Purpose |
+| --- | --- |
+| `index.html` | Defines the page, the New grid button, and the empty board. |
+| `style.css` | Controls the board size, Flexbox layout, and drawing color. |
+| `script.js` | Creates the squares, handles mouse movement, and rebuilds the board. |
