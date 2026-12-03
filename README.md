@@ -13,6 +13,9 @@ Etch-a-Sketch is a browser drawing board built for [The Odin Project’s Foundat
 
 ## How it works
 
+Try a grid of **2** first. You should get four squares. Move across two squares and move the pointer off the board. Those two should stay dark. Change the size to **3** and watch the old drawing disappear as the code replaces the four squares with nine new ones. You can rebuild the grid repeatedly because the mouse listener belongs to the board that stays in place.
+
+
 - **Building the board.** `buildGrid()` uses one loop to create the rows and another to fill each row with squares. It assembles the rows in a document fragment, then uses `replaceChildren()` to swap in the finished board in one step.
 - **Sizing the squares.** Flexbox stacks the rows and divides each row into equal-width squares. CSS keeps the board square and limits its width to 640 pixels, so increasing the number of squares makes each square smaller.
 - **Drawing with the mouse.** A single `mouseover` listener on the board checks which element the mouse entered. When that element is a square, JavaScript adds the `drawn` class and CSS changes its background color. The listener stays attached to the board when the squares are replaced.
