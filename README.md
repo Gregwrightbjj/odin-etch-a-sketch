@@ -24,12 +24,17 @@ Try a grid of **2** first. You should get four squares. Move across two squares 
 ## Run locally
 
 ```bash
-# Download the project and enter its folder.
+# Download the project. Expect an odin-etch-a-sketch folder.
 git clone https://github.com/Gregwrightbjj/odin-etch-a-sketch.git
+
+# Enter the folder that contains index.html and the drawing board code.
 cd odin-etch-a-sketch
+
+# Open the page from WSL. Expect a 16-by-16 board and the New grid button.
+explorer.exe "$(wslpath -w "$PWD/index.html")"
 ```
 
-Open `index.html` in a desktop browser. The project uses plain HTML, CSS, and JavaScript and runs directly from the saved files.
+If you cloned the project earlier, start by entering its existing folder. In a desktop browser, pass the pointer over one square and then move away. The square should stay dark. If the controls appear but there is no board, open **F12 → Console** and check for an error loading or running `script.js`.
 
 ## Project files
 
