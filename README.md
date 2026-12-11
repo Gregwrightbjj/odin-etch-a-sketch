@@ -6,6 +6,10 @@ Etch-a-Sketch is a browser drawing board built for [The Odin Project’s Foundat
 
 ## Visual walkthrough
 
+![Etch-a-Sketch with the New grid button above the starting drawing grid](docs/screenshots/etch-a-sketch-browser.png)
+
+**How to read it.** The **New grid** button rebuilds the board. Each small square can hold one mark.
+
 Move across the grid to leave a mark, then use **New grid** to clear and resize the board. [Open the project walkthrough](https://github.com/Gregwrightbjj/Full_Stack/blob/main/PROJECT_CHEAT_SHEETS/odin-etch-a-sketch.md)
 
 ## How to use it
