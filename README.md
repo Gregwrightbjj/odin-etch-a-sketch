@@ -4,6 +4,10 @@
 
 Etch-a-Sketch is a browser drawing board built for [The Odin Project’s Foundations curriculum](https://www.theodinproject.com/lessons/foundations-etch-a-sketch). The project practices creating page elements with JavaScript, arranging them with CSS Flexbox, and responding to mouse and button events.
 
+## Visual walkthrough
+
+Move across the grid to leave a mark, then use **New grid** to clear and resize the board. [Open the project walkthrough](https://github.com/Gregwrightbjj/Full_Stack/blob/main/PROJECT_CHEAT_SHEETS/odin-etch-a-sketch.md)
+
 ## How to use it
 
 1. Open the demo. The board starts with 16 rows of 16 squares.
