@@ -1,4 +1,4 @@
-# Etch-a-Sketch
+# Project 04 · Etch-a-Sketch
 
 **Live demo** · [Open the drawing board](https://gregwrightbjj.github.io/odin-etch-a-sketch/)
 
