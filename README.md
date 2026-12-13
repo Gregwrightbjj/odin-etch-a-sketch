@@ -1,8 +1,8 @@
 # Project 04 · Etch-a-Sketch
 
-**Live demo** · [Open the drawing board](https://gregwrightbjj.github.io/odin-etch-a-sketch/)
-
 Etch-a-Sketch is a browser drawing board built for [The Odin Project’s Foundations curriculum](https://www.theodinproject.com/lessons/foundations-etch-a-sketch). The project practices creating page elements with JavaScript, arranging them with CSS Flexbox, and responding to mouse and button events.
+
+**Live demo** · [Open the drawing board](https://gregwrightbjj.github.io/odin-etch-a-sketch/)
 
 ## Visual walkthrough
 
@@ -44,7 +44,11 @@ cd odin-etch-a-sketch
 explorer.exe "$(wslpath -w "$PWD/index.html")"
 ```
 
+**What these commands do.** Git downloads the repository and its history into `odin-etch-a-sketch`. The folder changes put the following project commands inside the clone. WSL translates the HTML file’s path. Windows opens the file in the associated browser.
+
 If you cloned the project earlier, start by entering its existing folder. In a desktop browser, pass the pointer over one square and then move away. The square should stay dark. If the controls appear but there is no board, open **F12 → Console** and check for an error loading or running `script.js`.
+
+**Follow one example.** Build an `8`-by-`8` board and count one row. It has eight squares. The script makes eight rows that each have eight squares, so there are **64** squares altogether. The number you enter is the length of one side. If you inspect the whole board in DevTools, expect 64 `.square` elements.
 
 ## If you get stuck
 
