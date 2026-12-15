@@ -66,3 +66,7 @@ If you cloned the project earlier, start by entering its existing folder. In a d
 | `index.html` | Defines the page, the New grid button, and the empty board. |
 | `style.css` | Controls the board size, Flexbox layout, and drawing color. |
 | `script.js` | Creates the squares, handles mouse movement, and rebuilds the board. |
+
+## What you just did
+
+You made JavaScript build the board and give each visited square a mark that stays after the mouse leaves. Asking for 64 squares per side gives you 4,096 smaller squares in the same space. Canceling keeps the old drawing because the rebuild never starts.
